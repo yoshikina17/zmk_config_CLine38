@@ -126,3 +126,8 @@
 &uicr {
     nfct-pins-as-gpios;
 };
+
+// Keep the Studio UART as the only USB serial interface.
+&board_cdc_acm_uart {
+    status = "disabled";
+};
