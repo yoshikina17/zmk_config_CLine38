@@ -24,19 +24,19 @@
         double_quotation {
             bindings = <&kp DOUBLE_QUOTES>;
             key-positions = <17 18>;
-            layers = <0 1 2 3 4 5 6 7 8 9 10 11 12 13>;
+            layers = <0 1 2 3 4 5 6 7 8 9 10 12 13>;
         };
 
         kana {
             bindings = <&kp LANGUAGE_1>;
             key-positions = <36 16>;
-            layers = <0 1 2 3 4 5 6 7 8 9 10 11 12 13>;
+            layers = <0 1 2 3 4 5 6 7 8 9 10 12 13>;
         };
 
         eisuu {
             bindings = <&kp LANGUAGE_2>;
             key-positions = <36 17>;
-            layers = <0 1 2 3 4 5 6 7 8 9 10 11 12 13>;
+            layers = <0 1 2 3 4 5 6 7 8 9 10 12 13>;
         };
     };
 
@@ -116,6 +116,20 @@
             #binding-cells = <1>;
             bindings = <&to 0 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
             label = "TO_LAYER_0";
+        };
+
+        up10: up_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp UP &kp UP &kp UP &kp UP &kp UP &kp UP &kp UP &kp UP &kp UP &kp UP>;
+            label = "UP_10";
+        };
+
+        down10: down_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp DOWN &kp DOWN &kp DOWN &kp DOWN &kp DOWN &kp DOWN &kp DOWN &kp DOWN &kp DOWN &kp DOWN>;
+            label = "DOWN_10";
         };
 
         up5: up_5 {
@@ -246,7 +260,7 @@
         C_h {
             bindings = <
 &none  &cmd_key_to LC(W) 1      &none  &to 11  &none               &none  &none        &none  &none  &none
-&to 9  &cmd_key_to LG(PSCRN) 1  &none  &none   &none               &none  &none        &none  &none  &none
+&to 9  &cmd_key_to LG(PSCRN) 1  &none  &none   &none               &to 11  &none        &none  &none  &none
 &none  &none                    &none  &none   &none               &none  &none        &none  &none  &to 1
        &none                    &none  &none   &none     &none     &none  &mo_to 12 1                &none
             >;
@@ -270,12 +284,12 @@
             >;
         };
 
-        C_hr {
+        Right {
             bindings = <
-&heading1  &heading2  &heading3  &heading4  &heading5               &none  &none        &none  &none  &none
-&none      &none      &none      &none      &none                   &none  &none        &none  &none  &none
-&none      &none      &none      &none      &none                   &none  &none        &none  &none  &to 1
-           &none      &none      &none      &none         &none     &none  &mo_to 12 1                &none
+&heading1  &heading2  &heading3  &heading4  &heading5               &up10       &up5         &kp UP    &down5     &down10
+&none      &none      &none      &none      &none                   &none       &kp LEFT     &kp DOWN  &kp RIGHT  &none
+&none      &none      &none      &none      &none                   &kp PG_UP   &kp PG_DN    &none     &kp LA(D)  &kp ESCAPE
+           &none      &none      &none      &none         &none     &none       &mo_to 12 1                        &to 0
             >;
         };
 
