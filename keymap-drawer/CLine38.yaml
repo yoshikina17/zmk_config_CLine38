@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: CLine38}
 layers:
-  default:
+  Base:
   - Q
   - W
   - E
@@ -11,17 +11,17 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LCTRL}
-  - S
-  - D
-  - F
+  - A
+  - {t: S, h: LCTRL}
+  - {t: D, h: LALT}
+  - {t: F, h: LGUI}
   - G
   - H
-  - J
-  - K
-  - L
-  - {t: '-', h: RSFT}
-  - {t: Z, h: LSFT}
+  - {t: J, h: RGUI}
+  - {t: K, h: RALT}
+  - {t: L, h: RCTRL}
+  - {t: BACKSPACE, h: semicolon}
+  - Z
   - X
   - C
   - V
@@ -30,95 +30,484 @@ layers:
   - M
   - ','
   - .
-  - SCROLL
-  - LGUI
-  - LALT
-  - {t: INT MUHENKAN, h: MOUSE}
-  - {t: SPACE, h: '1'}
-  - {t: INT HENKAN, h: LSFT}
-  - RET
-  - BSPC
-  - DEL
-  '1':
-  - ^
-  - '7'
-  - '8'
-  - '9'
-  - '@'
-  - (
-  - )
-  - '"'
-  - ;
-  - '!'
-  - +
-  - '4'
-  - '5'
-  - '6'
-  - '#'
-  - '['
-  - ']'
-  - ''''
-  - ':'
-  - '?'
-  - '*'
+  - ESCAPE
+  - LEFT WIN
+  - ''
+  - ''
+  - {t: LANGUAGE 2, h: Eisu}
+  - {t: SPACE, h: LEFT SHIFT}
+  - {t: SPACE, h: LEFT SHIFT}
+  - {t: Cmd, h: Kana}
+  - {t: '''', h: Bluetooth}
+  Cmd:
+  - {t: Word, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PG UP
+  - '&up5'
+  - '&down5'
+  - PG DN
+  - '&left5'
+  - LEFT
+  - RIGHT
+  - '&right5'
+  - {t: Sel, h: toggle}
+  - {t: C_h, h: toggle}
+  - HOME
+  - UP
+  - DOWN
+  - END
+  - DELETE
+  - BACKSPACE
+  - Ctl+C
+  - Ctl+V
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - LEFT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - ''
+  Eisu:
+  - Sft+1
+  - Sft+2
+  - Sft+3
+  - Sft+4
+  - Sft+5
+  - '='
+  - Sft+;
+  - '-'
+  - Sft+'
+  - /
   - '1'
   - '2'
   - '3'
-  - _
-  - /
-  - \
-  - '&'
-  - '|'
-  - '%'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
   - '0'
-  - .
-  - ','
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ']'
+  - \
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - RET
-  - BSPC
-  - $
-  MOUSE:
   - {t: ▽, type: trans}
-  - F7
-  - F8
-  - F9
-  - F10
-  - Ctl+Y
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  ARROW:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - UP
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - LEFT
+  - DOWN
+  - RIGHT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  SCROLL:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Word:
+  - {t: Cmd, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PG UP
+  - '&up5'
+  - '&down5'
+  - PG DN
+  - Ctl+LEFT
+  - LEFT
+  - RIGHT
+  - Ctl+RIGHT
+  - {t: WSel, h: toggle}
+  - {t: C_h, h: toggle}
+  - HOME
+  - UP
+  - DOWN
+  - END
+  - DELETE
+  - BACKSPACE
   - Ctl+C
   - Ctl+V
-  - Ctl+X
-  - Ctl+P
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - ''
+  Sel:
+  - {t: WSel, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Sft+PG UP
+  - '&select_up5'
+  - '&select_down5'
+  - Sft+PG DN
+  - '&select_left5'
+  - Sft+LEFT
+  - Sft+RIGHT
+  - '&select_right5'
+  - {t: Cmd, h: toggle}
+  - ''
+  - Sft+HOME
+  - Sft+UP
+  - Sft+DOWN
+  - Sft+END
+  - DELETE
+  - '&cmd_key_to BACKSPACE 1'
+  - '&cmd_key_to LC(C) 1'
+  - '&cmd_key_to LC(V) 1'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - ''
+  WSel:
+  - {t: Sel, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Sft+PG UP
+  - '&select_up5'
+  - '&select_down5'
+  - Sft+PG DN
+  - Sft+Ctl+LEFT
+  - Sft+LEFT
+  - Sft+RIGHT
+  - Sft+Ctl+RIGHT
+  - {t: Word, h: toggle}
+  - ''
+  - Sft+HOME
+  - Sft+UP
+  - Sft+DOWN
+  - Sft+END
+  - DELETE
+  - '&cmd_key_to BACKSPACE 5'
+  - '&cmd_key_to LC(C) 5'
+  - '&cmd_key_to LC(V) 5'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - ''
+  C_h:
+  - ''
+  - '&cmd_key_to LC(W) 1'
+  - ''
+  - {t: Right, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: C_ha, h: toggle}
+  - '&cmd_key_to LG(PSCRN) 1'
+  - ''
+  - ''
+  - ''
+  - {t: Right, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - ''
+  C_ha:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: C_haa, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - ''
+  C_haa:
+  - Sft+1
+  - Sft+2
+  - Sft+3
+  - Sft+4
+  - Sft+5
+  - '='
+  - Sft+;
+  - '-'
+  - Sft+'
+  - /
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ']'
+  - \
+  - {t: Cmd, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - ''
+  Right:
+  - '&heading1'
+  - '&heading2'
+  - '&heading3'
+  - '&heading4'
+  - '&heading5'
+  - '&up10'
+  - '&up5'
+  - UP
+  - '&down5'
+  - '&down10'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '&mkp MB4'
+  - LEFT
+  - DOWN
+  - RIGHT
+  - '&mkp MB5'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PG UP
+  - PG DN
+  - ''
+  - Alt+D
+  - ESCAPE
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Cmd, h: Kana}
+  - {t: Base, h: toggle}
+  Kana:
   - {t: ▽, type: trans}
-  - F4
-  - F5
-  - F6
-  - F11
-  - Ctl+Z
-  - '&mkp MB1'
-  - UP ARROW
-  - '&mkp MB2'
-  - Ctl+F
   - {t: ▽, type: trans}
-  - F1
-  - F2
-  - F3
-  - F12
-  - Ctl+A
-  - LEFT ARROW
-  - DOWN ARROW
-  - RIGHT ARROW
-  - HOME
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&cmd_key_to LANGUAGE_1 0'
+  - '&cmd_key_to LANGUAGE_2 0'
+  - {t: ▽, type: trans}
+  - ;
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - /
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - RET
-  - BSPC
-  - ESC
-  SCROLL:
-  - BT CLR
+  semicolon:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -128,8 +517,17 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - BT CLR ALL
-  - {t: BT, h: '4'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - TAB
+  - {t: ▽, type: trans}
+  - ENTER
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -139,24 +537,134 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  pc_win:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - LGUI
+  - ''
+  - ''
+  - INT MUHENKAN
+  - SPACE
+  - SPACE
+  - INT HENKAN
+  - {t: '-', h: Bluetooth}
+  pc_mac:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - LGUI
+  - ''
+  - ''
+  - LANGUAGE 2
+  - SPACE
+  - SPACE
+  - LANGUAGE 1
+  - {t: '-', h: Bluetooth}
+  Bluetooth:
+  - {t: ▽, type: trans}
+  - {t: pc_mac, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - {t: Base, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {t: BT, h: '0'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&bootloader'
+  - {t: MOUSE, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&studio_unlock'
   - {t: ▽, type: trans}
+  - {t: BT CLR ALL, type: held}
+  MOUSE:
   - {t: ▽, type: trans}
-  '4':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -168,100 +676,21 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: BT, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - '&mkp MB1'
+  - '&mkp MB3'
+  - '&mkp MB2'
+  - {t: BACKSPACE, h: SCROLL}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - {t: BT, h: '3'}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: BT, h: '0'}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  '5':
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  '6':
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Alt+LEFT ARROW
+  - Alt+RIGHT ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -274,7 +703,15 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [12, 13]
-  k: TAB
-- p: [11, 12]
-  k: Sft+TAB
+- p: [18, 19]
+  k: ENTER
+  l: [Base, Kana, semicolon, pc_win, pc_mac]
+- p: [17, 18]
+  k: '"'
+  l: [Base, Cmd, Eisu, ARROW, SCROLL, Word, Sel, WSel, C_h, C_ha, C_haa, Kana, semicolon]
+- p: [36, 16]
+  k: LANGUAGE 1
+  l: [Base, Cmd, Eisu, ARROW, SCROLL, Word, Sel, WSel, C_h, C_ha, C_haa, Kana, semicolon]
+- p: [36, 17]
+  k: LANGUAGE 2
+  l: [Base, Cmd, Eisu, ARROW, SCROLL, Word, Sel, WSel, C_h, C_ha, C_haa, Kana, semicolon]
