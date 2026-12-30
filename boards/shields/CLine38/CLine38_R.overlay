@@ -71,6 +71,13 @@
         <&zip_temp_layer 16 700>;                          // MOUSE
 
 
+    // Keep Right's navigation keys active while moving the trackball.
+    right_navigation {
+        layers = <11>;
+        input-processors = <&mouse_runtime_input_processor>,
+                           <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>;
+    };
+
     scroller {
         layers = <4>;
         input-processors = 
