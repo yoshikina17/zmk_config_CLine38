@@ -15,6 +15,12 @@
     combos {
         compatible = "zmk,combos";
 
+        semicolon_l_enter {
+            bindings = <&kp ENTER>;
+            key-positions = <18 19>;
+            layers = <0 12 13 14 15>;
+        };
+
         double_quotation {
             bindings = <&kp DOUBLE_QUOTES>;
             key-positions = <17 18>;
@@ -296,7 +302,7 @@
         semicolon {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                &trans  &trans   &trans     &trans  &trans
-&trans  &trans  &trans  &trans  &trans                &trans  &kp TAB  &kp ENTER  &trans  &trans
+&trans  &trans  &trans  &trans  &trans                &trans  &kp TAB  &trans     &kp ENTER  &trans
 &trans  &trans  &trans  &trans  &trans                &trans  &trans   &trans     &trans  &trans
         &trans  &trans  &trans  &trans     &trans     &trans  &trans                      &trans
             >;
