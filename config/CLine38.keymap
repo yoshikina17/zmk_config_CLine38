@@ -171,8 +171,7 @@
     keymap {
         compatible = "zmk,keymap";
 
-        win {
-            display-name = "デフォルト";
+        Base {
             bindings = <
 &kp Q  &kp W         &kp E       &kp R       &kp T                                         &kp Y                 &kp U        &kp I       &kp O        &kp P
 &kp A  &mt LCTRL S   &mt LALT D  &mt LGUI F  &kp G                                         &kp H                 &mt RGUI J   &mt RALT K  &mt RCTRL L  &lt 13 BACKSPACE
@@ -181,8 +180,7 @@
             >;
         };
 
-        cmd_win {
-            display-name = "コマンドモード";
+        Cmd {
             bindings = <
 &to 5       &none          &none      &none      &none               &none  &kp PG_UP    &up5    &down5    &kp PG_DN
 &left5      &kp LEFT       &kp RIGHT  &right5    &to 6               &to 8  &kp HOME     &kp UP  &kp DOWN  &kp END
@@ -191,8 +189,7 @@
             >;
         };
 
-        eisuu_pressed {
-            display-name = "英数";
+        Eisu {
             bindings = <
 &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)                &kp EQUAL  &kp LS(SEMICOLON)  &kp MINUS          &kp LS(SINGLE_QUOTE)  &kp SLASH
 &kp N1      &kp N2      &kp N3      &kp N4      &kp N5                    &kp N6     &kp N7             &kp N8             &kp N9                &kp N0
@@ -219,8 +216,7 @@
             >;
         };
 
-        cmd_win_word {
-            display-name = "単語移動モード";
+        Word {
             bindings = <
 &to 1         &none          &none      &none          &none               &none  &kp PG_UP    &up5    &down5    &kp PG_DN
 &kp LC(LEFT)  &kp LEFT       &kp RIGHT  &kp LC(RIGHT)  &to 7               &to 8  &kp HOME     &kp UP  &kp DOWN  &kp END
@@ -229,8 +225,7 @@
             >;
         };
 
-        cmd_win_select {
-            display-name = "選択モード";
+        Sel {
             bindings = <
 &to 7          &none                    &none                &none                &none               &none  &kp LS(PG_UP)  &select_up5  &select_down5  &kp LS(PG_DN)
 &select_left5  &kp LS(LEFT)             &kp LS(RIGHT)        &select_right5       &to 1               &none  &kp LS(HOME)   &kp LS(UP)   &kp LS(DOWN)   &kp LS(END)
@@ -239,8 +234,7 @@
             >;
         };
 
-        cmd_win_word_select {
-            display-name = "単語選択モード";
+        WSel {
             bindings = <
 &to 6             &none                    &none                &none                &none               &none  &kp LS(PG_UP)  &select_up5  &select_down5  &kp LS(PG_DN)
 &kp LS(LC(LEFT))  &kp LS(LEFT)             &kp LS(RIGHT)        &kp LS(LC(RIGHT))    &to 5               &none  &kp LS(HOME)   &kp LS(UP)   &kp LS(DOWN)   &kp LS(END)
@@ -249,8 +243,7 @@
             >;
         };
 
-        cmd_win_h {
-            display-name = "C_h";
+        C_h {
             bindings = <
 &none  &cmd_key_to LC(W) 1      &none  &to 11  &none               &none  &none        &none  &none  &none
 &to 9  &cmd_key_to LG(PSCRN) 1  &none  &none   &none               &none  &none        &none  &none  &none
@@ -259,8 +252,7 @@
             >;
         };
 
-        cmd_win_ha {
-            display-name = "C_ha";
+        C_ha {
             bindings = <
 &none   &none  &none  &none  &none               &none  &none        &none  &none  &none
 &to 10  &none  &none  &none  &none               &none  &none        &none  &none  &none
@@ -269,8 +261,7 @@
             >;
         };
 
-        cmd_win_haa_symbols {
-            display-name = "C_haa";
+        C_haa {
             bindings = <
 &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)               &kp EQUAL  &kp LS(SEMICOLON)  &kp MINUS          &kp LS(SINGLE_QUOTE)  &kp SLASH
 &kp N1      &kp N2      &kp N3      &kp N4      &kp N5                   &kp N6     &kp N7             &kp N8             &kp N9                &kp N0
@@ -279,8 +270,7 @@
             >;
         };
 
-        cmd_win_hr_heading {
-            display-name = "C_hr";
+        C_hr {
             bindings = <
 &heading1  &heading2  &heading3  &heading4  &heading5               &none  &none        &none  &none  &none
 &none      &none      &none      &none      &none                   &none  &none        &none  &none  &none
@@ -289,8 +279,7 @@
             >;
         };
 
-        kana_pressed {
-            display-name = "かな";
+        Kana {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                &trans  &trans                    &trans                    &trans  &trans
 &trans  &trans  &trans  &trans  &trans                &trans  &cmd_key_to LANGUAGE_1 0  &cmd_key_to LANGUAGE_2 0  &trans  &kp SEMICOLON
